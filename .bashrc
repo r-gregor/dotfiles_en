@@ -117,3 +117,5 @@ export FZF_CTRL_R_OPTS="--extended-exact"
 
 # [ -f ~/.fzf.bash ] && source ~/.fzf.bash
 
+export MSYSTEM=''
+
